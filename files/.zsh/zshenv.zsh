@@ -110,3 +110,12 @@ host_config="$ZSH/host/$host.zsh"
 if [[ -f $host_config ]]; then
     source $host_config
 fi
+
+
+# bun completions
+[ -s "/Users/Vidur/.bun/_bun" ] && source "/Users/Vidur/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
