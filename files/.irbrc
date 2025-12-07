@@ -1,5 +1,5 @@
 # Woohoo history!
-require 'irb/ext/save-history'
+#require 'irb/ext/save-history'
 
 if IRB.singleton_methods.include?(:conf)
     IRB.conf[:SAVE_HISTORY] = 200
