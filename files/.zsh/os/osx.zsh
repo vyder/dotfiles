@@ -28,6 +28,7 @@ alias lla='ls -Al'
 alias l='ls -A -l'
 
 # Editor
+alias nano='/opt/homebrew/bin/nano'
 #a () {
 #    if [ $# -eq 0 ]; then
 #        atom .
