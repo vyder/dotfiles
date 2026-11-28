@@ -1,5 +1,5 @@
 alias c='clear'
-alias server='python -m SimpleHTTPServer'
+alias server='python3 -m http.server 8000'
 alias getip='curl ipinfo.io'
 alias -g L='less -Rf'
 t () {
