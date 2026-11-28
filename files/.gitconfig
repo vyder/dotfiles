@@ -169,6 +169,7 @@
 
 # Get origin remote url
     rem = remote get-url origin
+    redate = "!f() { GIT_COMMITTER_DATE=\"$1\" git commit --amend --no-edit --date \"$1\"; }; f"
 
 [color]
     ui = true
