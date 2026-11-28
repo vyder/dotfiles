@@ -26,7 +26,7 @@ t () {
 alias n='nano'
 alias be='bundle exec'
 alias reload='source ~/.zshrc'
-alias sleep='pmset sleepnow'
+alias zzz='pmset sleepnow'
 alias load_scmpuff='eval "$(scmpuff init -s --aliases=false)"'
 alias y='yarn'
 
